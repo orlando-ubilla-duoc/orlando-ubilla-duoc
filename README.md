@@ -3,7 +3,7 @@
 **Analista Programador Computacional**<br />
 ✉️ or.ubilla@duocuc.cl <br />
 🇨🇱 Chileno<br />
-♎️ 39<br />
+♎️ 40<br />
 
 
 ## 🛠 Skills
